@@ -6,3 +6,10 @@ Projects known to use wlroots:
 * [Way Cooler](http://way-cooler.org/)
 * [Wayfire](https://github.com/ammen99/wayfire)
 * [Waymonad](https://github.com/waymonad/waymonad)
+
+Known bindings to other programming languages:
+
+* [Haskell](https://github.com/swaywm/hsroots)
+* [OCaml](https://github.com/swaywm/wlroots-ocaml)
+* [Python](https://github.com/flacjacket/pywlroots)
+* [Rust](https://github.com/swaywm/wlroots-rs)
