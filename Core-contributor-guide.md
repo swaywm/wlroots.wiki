@@ -35,5 +35,5 @@ don't have time to review, assign someone else.
 
 - If it's small-to-medium and in your domain, merge it whenever you feel
   comfortable with it
-- If it's largeish, merge it when it has 2 approving reviews
+- If it's medium-to-large, merge it when it has 2 approving reviews
 - If it's large-to-huge, @SirCmpwn will merge it
