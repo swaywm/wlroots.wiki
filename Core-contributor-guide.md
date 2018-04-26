@@ -1,30 +1,23 @@
-Welcome to the project! Please read this scatterbrained collection of wisdom
-gathered by other core contributors.
+Welcome to the project! Please read this scatterbrained collection of wisdom gathered by other core contributors.
 
 **Golden rules**
 
-- Breaking the rules is okay, but only if you are prepared to justify
-  it to everyone else (and they agree with you).
+- Breaking the rules is okay, but only if you are prepared to justify it to everyone else (and they agree with you).
 - Edit this wiki page
 
 **Submitting your patches**
 
-Avoid merging or directly committing your own patches, unless they're small
-and limited to documentation or something.
+Avoid merging or directly committing your own patches, unless they're small and limited to documentation or something. For most changes, submit the patch normally.
 
 **Triaging patches**
 
-If you see a patch which doesn't have any reviewers assigned (including ones you
-submit yourself): triage it. Add some labels if you like, and assign some
-reviewers. Follow these steps until you have a number of reviewers proportional
-to the complexity of the change:
+If you see a patch which doesn't have any reviewers assigned (including ones you submit yourself): triage it. Add some labels if you like, and assign some reviewers. Follow these steps until you have a number of reviewers proportional to the complexity of the change:
 
 1. Assign SirCmpwn
 2. Assign people who work a lot in the domain of the patch
 3. Assign a selection from everyone else with a roughly even distribution
 
-If you get assigned to a patch you don't think is in your domain and/or you
-don't have time to review, assign someone else.
+If you get assigned to a patch you don't think is in your domain and/or you don't have time to review, assign someone else.
 
 **Reviewing patches**
 
@@ -33,7 +26,6 @@ don't have time to review, assign someone else.
 
 **Merging patches**
 
-- If it's small-to-medium and in your domain, merge it whenever you feel
-  comfortable with it
+- If it's small-to-medium and in your domain, merge it whenever you feel comfortable with it
 - If it's medium-to-large, merge it when it has 2 approving reviews
 - If it's large-to-huge, SirCmpwn will merge it
