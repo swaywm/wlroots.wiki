@@ -29,3 +29,5 @@ If you get assigned to a patch you don't think is in your domain and/or you don'
 - If it's small-to-medium and in your domain, merge it whenever you feel comfortable with it
 - If it's medium-to-large, merge it when it has 2 approving reviews
 - If it's large-to-huge, SirCmpwn will merge it
+
+Don't forget to thank the contributor.
