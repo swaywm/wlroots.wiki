@@ -4,6 +4,7 @@ Projects known to use wlroots:
 * [Librem5](https://developer.puri.sm/)
 * [Sway](http://swaywm.org)
 * [Way Cooler](http://way-cooler.org/)
+* [Waybox](https://github.com/wizbright/waybox)
 * [Wayfire](https://github.com/ammen99/wayfire)
 * [Waymonad](https://github.com/waymonad/waymonad)
 
