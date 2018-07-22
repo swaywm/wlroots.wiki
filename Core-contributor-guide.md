@@ -13,9 +13,8 @@ Avoid merging or directly committing your own patches, unless they're small and 
 
 If you see a patch which doesn't have any reviewers assigned (including ones you submit yourself): triage it. Add some labels if you like, and assign some reviewers. Follow these steps until you have a number of reviewers proportional to the complexity of the change:
 
-1. Assign SirCmpwn
-2. Assign people who work a lot in the domain of the patch
-3. Assign a selection from everyone else with a roughly even distribution
+1. Assign people who work a lot in the domain of the patch
+2. Assign a selection from everyone else with a roughly even distribution
 
 If you get assigned to a patch you don't think is in your domain and/or you don't have time to review, assign someone else.
 
