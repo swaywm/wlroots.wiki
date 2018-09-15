@@ -11,6 +11,7 @@ Projects known to use wlroots:
 
 Known bindings to other programming languages:
 
+* [Common Lisp](https://github.com/wlroots/cl-wlroots)
 * [Go](https://github.com/alexbakker/go-wlroots)
 * [Haskell](https://github.com/swaywm/hsroots)
 * [OCaml](https://github.com/swaywm/wlroots-ocaml)
