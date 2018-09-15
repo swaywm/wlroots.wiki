@@ -5,6 +5,7 @@ Projects known to use wlroots:
 * [Mahogany](https://github.com/sdilts/mahogany)
 * [Sway](http://swaywm.org)
 * [Tablecloth](https://github.com/topisani/tablecloth)
+* [Trinkster](https://github.com/Dreyri/trinkster)
 * [Way Cooler](http://way-cooler.org/)
 * [Waybox](https://github.com/wizbright/waybox)
 * [Wayfire](https://github.com/ammen99/wayfire)
