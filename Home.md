@@ -1,21 +1,2 @@
-Projects known to use wlroots:
-
-* [bspwc](https://github.com/Bl4ckb0ne/bspwc)
-* [Librem5](https://developer.puri.sm/)
-* [Mahogany](https://github.com/sdilts/mahogany)
-* [Sway](http://swaywm.org)
-* [Tablecloth](https://github.com/topisani/tablecloth)
-* [Trinkster](https://github.com/Dreyri/trinkster)
-* [Way Cooler](http://way-cooler.org/)
-* [Waybox](https://github.com/wizbright/waybox)
-* [Wayfire](https://github.com/ammen99/wayfire)
-* [Waymonad](https://github.com/waymonad/waymonad)
-
-Known bindings to other programming languages:
-
-* [Common Lisp](https://github.com/swaywm/cl-wlroots)
-* [Go](https://github.com/swaywm/go-wlroots)
-* [Haskell](https://github.com/swaywm/hsroots)
-* [OCaml](https://github.com/swaywm/wlroots-ocaml)
-* [Python](https://github.com/flacjacket/pywlroots)
-* [Rust](https://github.com/swaywm/wlroots-rs)
+- [Getting started](https://github.com/swaywm/wlroots/wiki/Getting-started)
+- [Projects using wlroots](https://github.com/swaywm/wlroots/wiki/Projects-which-use-wlroots)
