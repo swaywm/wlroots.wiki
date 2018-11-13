@@ -19,3 +19,7 @@ Known bindings to other programming languages:
 * [OCaml](https://github.com/swaywm/wlroots-ocaml)
 * [Python](https://github.com/flacjacket/pywlroots)
 * [Rust](https://github.com/swaywm/wlroots-rs)
+
+Interesting related projects:
+
+* [oculi](https://github.com/limaconaudio/oculi)
