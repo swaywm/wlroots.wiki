@@ -3,6 +3,7 @@ Projects known to use wlroots:
 * [bspwc](https://github.com/Bl4ckb0ne/bspwc)
 * [Librem5](https://developer.puri.sm/)
 * [Mahogany](https://github.com/sdilts/mahogany)
+* [pywm](https://github.com/jbuchermn/pywm)
 * [Sway](http://swaywm.org)
 * [Tablecloth](https://github.com/topisani/tablecloth)
 * [Trinkster](https://github.com/Dreyri/trinkster)
@@ -10,6 +11,7 @@ Projects known to use wlroots:
 * [Waybox](https://github.com/wizbright/waybox)
 * [Wayfire](https://github.com/ammen99/wayfire)
 * [Waymonad](https://github.com/waymonad/waymonad)
+* [vimway](https://github.com/joalon/vimway)
 
 Known bindings to other programming languages:
 
