@@ -26,7 +26,7 @@ We hang out in [#sway-devel](https://webchat.freenode.net/?channels=sway-devel),
 
 [Writing a Wayland Compositor, Part 3: Rendering a window](https://drewdevault.com/2018/02/28/Writing-a-wayland-compositor-part-3.html)
 
-[tinywl: a small Wayland compositor written with wlroots](https://git.sr.ht/~sircmpwn/tinywl/)
+[tinywl: a small Wayland compositor written with wlroots (annotated)](https://gist.github.com/ddevault/ae4d1cdcca97ffeb2c35f0878d75dc17)
 
 [Input handling in wlroots](https://drewdevault.com/2018/07/17/Input-handling-in-wlroots.html)
 
