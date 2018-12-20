@@ -1,6 +1,7 @@
 Projects known to use wlroots:
 
 * [bspwc](https://github.com/Bl4ckb0ne/bspwc)
+* [fenestra](https://github.com/telent/fenestra)
 * [kiwmi](https://github.com/buffet/kiwmi)
 * [Librem5](https://developer.puri.sm/)
 * [Mahogany](https://github.com/sdilts/mahogany)
