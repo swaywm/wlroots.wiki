@@ -7,6 +7,7 @@ Projects known to use wlroots:
 * [kiwmi](https://github.com/buffet/kiwmi)
 * [Librem5](https://developer.puri.sm/)
 * [Mahogany](https://github.com/sdilts/mahogany)
+* [Marina](https://github.com/bobcao3/Marina)
 * [pywm](https://github.com/jbuchermn/pywm)
 * [Sway](http://swaywm.org)
 * [Tablecloth](https://github.com/topisani/tablecloth)
