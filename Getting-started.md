@@ -12,7 +12,7 @@ We're still working on stabilizing the interface, and most interfaces are subjec
 
 ## Documentation
 
-wlroots is largely documented through comments in the headers. Read 'em.
+wlroots is largely documented through comments in the headers. Read 'em. Also check out [tinywl](https://github.com/swaywm/wlroots/tree/master/tinywl).
 
 ## Support
 
