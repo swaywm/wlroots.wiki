@@ -1,15 +1,15 @@
 Welcome to the project! Please read this scatterbrained collection of wisdom gathered by other core contributors.
 
-**Golden rules**
+## Golden rules
 
 - Breaking the rules is okay, but only if you are prepared to justify it to everyone else (and they agree with you).
 - Edit this wiki page
 
-**Submitting your patches**
+## Submitting your patches
 
 Avoid merging or directly committing your own patches, unless they're small and limited to documentation or something. For most changes, submit the patch normally.
 
-**Triaging patches**
+## Triaging patches
 
 If you see a patch which doesn't have any reviewers assigned (including ones you submit yourself): triage it. Add some labels if you like, and assign some reviewers. Follow these steps until you have a number of reviewers proportional to the complexity of the change:
 
@@ -18,12 +18,12 @@ If you see a patch which doesn't have any reviewers assigned (including ones you
 
 If you get assigned to a patch you don't think is in your domain and/or you don't have time to review, assign someone else.
 
-**Reviewing patches**
+## Reviewing patches
 
 - Don't be too shy to complain about code style issues
 - Ask for a test plan if you don't know how to test it
 
-**Merging patches**
+## Merging patches
 
 Wait for the continuous integration build to complete before merging.
 
@@ -35,7 +35,7 @@ Generally just use your common sense here.
 
 Don't forget to thank the contributor.
 
-**Releasing a new version**
+## Releasing a new version
 
 1. Bump the project version in `meson.build`
 2. Bump the SONAME in `meson.build`, if there are some ABI changes
