@@ -34,3 +34,9 @@ Wait for the continuous integration build to complete before merging.
 Generally just use your common sense here.
 
 Don't forget to thank the contributor.
+
+**Releasing a new version**
+
+1. Bump the project version in `meson.build`
+2. Bump the SONAME in `meson.build`
+3. Create an annotated tag and push it
