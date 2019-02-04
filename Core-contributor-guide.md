@@ -38,5 +38,5 @@ Don't forget to thank the contributor.
 **Releasing a new version**
 
 1. Bump the project version in `meson.build`
-2. Bump the SONAME in `meson.build`
+2. Bump the SONAME in `meson.build`, if there are some ABI changes
 3. Create an annotated tag and push it
