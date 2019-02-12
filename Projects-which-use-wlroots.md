@@ -2,6 +2,7 @@ Projects known to use wlroots:
 
 * [bspwc](https://github.com/Bl4ckb0ne/bspwc)
 * [Cage](https://github.com/Hjdskes/cage)
+* [ChameleonWM](https://github.com/NickSica/ChameleonWM)
 * [comfc](https://github.com/kragniz/comfc)
 * [fenestra](https://github.com/telent/fenestra)
 * [kiwmi](https://github.com/buffet/kiwmi)
