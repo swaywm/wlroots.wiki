@@ -21,7 +21,7 @@ Projects known to use wlroots:
 
 Known bindings to other programming languages:
 
-* [Chicken Scheme](https://github.com/drewt/chicken-wlroots)
+* [Chicken Scheme](https://github.com/swaywm/chicken-wlroots)
 * [Common Lisp](https://github.com/swaywm/cl-wlroots)
 * [Go](https://github.com/swaywm/go-wlroots)
 * [Haskell](https://github.com/swaywm/hsroots)
