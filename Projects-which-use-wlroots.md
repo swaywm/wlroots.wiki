@@ -24,6 +24,7 @@ Known bindings to other programming languages:
 * [Chicken Scheme](https://github.com/swaywm/chicken-wlroots)
 * [Common Lisp](https://github.com/swaywm/cl-wlroots)
 * [Go](https://github.com/swaywm/go-wlroots)
+* [Godot](https://git.sr.ht/~sircmpwn/gdwlroots)
 * [Haskell](https://github.com/swaywm/hsroots)
 * [OCaml](https://github.com/swaywm/wlroots-ocaml)
 * [Python](https://github.com/flacjacket/pywlroots)
