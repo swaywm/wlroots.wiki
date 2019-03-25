@@ -33,3 +33,5 @@ Known bindings to other programming languages:
 Interesting related projects:
 
 * [oculi](https://github.com/limaconaudio/oculi)
+
+List of projects using wlr-protocols: https://github.com/swaywm/wlr-protocols/wiki
