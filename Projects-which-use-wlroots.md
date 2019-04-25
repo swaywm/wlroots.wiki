@@ -18,6 +18,7 @@ Projects known to use wlroots:
 * [Waybox](https://github.com/wizbright/waybox)
 * [Wayfire](https://github.com/ammen99/wayfire)
 * [Waymonad](https://github.com/waymonad/waymonad)
+* [wio](https://git.sr.ht/~sircmpwn/wio)
 * [vimway](https://github.com/joalon/vimway)
 
 Known bindings to other programming languages:
