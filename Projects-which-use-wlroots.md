@@ -6,6 +6,7 @@ Projects known to use wlroots:
 * [comfc](https://github.com/kragniz/comfc)
 * [feathers](https://github.com/raven-os/feathers)
 * [fenestra](https://github.com/telent/fenestra)
+* [hikari](https://hub.darcs.net/raichoo/hikari)
 * [kiwmi](https://github.com/buffet/kiwmi)
 * [Librem5](https://developer.puri.sm/)
 * [Mahogany](https://github.com/sdilts/mahogany)
