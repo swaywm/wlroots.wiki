@@ -12,6 +12,7 @@ Projects known to use wlroots:
 * [Mahogany](https://github.com/sdilts/mahogany)
 * [Marina](https://github.com/bobcao3/Marina)
 * [pywm](https://github.com/jbuchermn/pywm)
+* [reminiscentia](https://github.com/Zepsylonum/reminiscentia)
 * [Sway](http://swaywm.org)
 * [Tablecloth](https://github.com/topisani/tablecloth)
 * [Trinkster](https://github.com/Dreyri/trinkster)
