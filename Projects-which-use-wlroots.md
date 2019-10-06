@@ -34,6 +34,7 @@ Known bindings to other programming languages:
 * [OCaml](https://github.com/swaywm/wlroots-ocaml)
 * [Python](https://github.com/flacjacket/pywlroots)
 * [Rust](https://github.com/swaywm/wlroots-rs)
+* [Swift](https://github.com/swiftwayland/swift-wlroots)
 
 Interesting related projects:
 
