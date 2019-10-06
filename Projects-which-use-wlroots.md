@@ -13,6 +13,7 @@ Projects known to use wlroots:
 * [Marina](https://github.com/bobcao3/Marina)
 * [pywm](https://github.com/jbuchermn/pywm)
 * [reminiscentia](https://github.com/Zepsylonum/reminiscentia)
+* [SimulaVR](https://github.com/SimulaVR/Simula)
 * [Sway](http://swaywm.org)
 * [Tablecloth](https://github.com/topisani/tablecloth)
 * [Trinkster](https://github.com/Dreyri/trinkster)
