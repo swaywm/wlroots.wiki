@@ -24,6 +24,7 @@ Projects known to use wlroots:
 * [Waymonad](https://github.com/waymonad/waymonad)
 * [wio](https://git.sr.ht/~sircmpwn/wio)
 * [wio+](https://notabug.org/Leon_Plickat/wio-plus)
+* [wxrc](https://git.sr.ht/~sircmpwn/wxrc)
 * [vimway](https://github.com/joalon/vimway)
 
 Known bindings to other programming languages:
