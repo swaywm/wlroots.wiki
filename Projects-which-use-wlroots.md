@@ -7,7 +7,6 @@ Projects known to use wlroots:
 * [feathers](https://github.com/raven-os/feathers)
 * [fenestra](https://github.com/telent/fenestra)
 * [halfway](https://github.com/kqo/halfway)
-* [hikari](https://hub.darcs.net/raichoo/hikari)
 * [kiwmi](https://github.com/buffet/kiwmi)
 * [Librem5](https://developer.puri.sm/)
 * [Mahogany](https://github.com/sdilts/mahogany)
