@@ -20,6 +20,8 @@ We hang out in [#sway-devel](https://webchat.freenode.net/?channels=sway-devel),
 
 ## Additional resources
 
+[The Wayland Protocol (book)](https://wayland-book.com)
+
 [Writing a Wayland Compositor, Part 1: Hello wlroots](https://drewdevault.com/2018/02/17/Writing-a-Wayland-compositor-1.html)
 
 [Writing a Wayland Compositor, Part 2: Rigging up the server](https://drewdevault.com/2018/02/22/Writing-a-wayland-compositor-part-2.html)
