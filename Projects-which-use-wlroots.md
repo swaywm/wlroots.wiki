@@ -9,6 +9,7 @@ Projects known to use wlroots:
 * [fenestra](https://github.com/telent/fenestra)
 * [Glass](https://github.com/Spindlyskit/glass)
 * [halfway](https://github.com/kqo/halfway)
+* [hikari](https://hikari.acmelabs.space/)
 * [kiwmi](https://github.com/buffet/kiwmi)
 * [Librem5](https://developer.puri.sm/)
 * [Mahogany](https://github.com/sdilts/mahogany)
