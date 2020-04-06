@@ -20,7 +20,6 @@ Projects known to use wlroots:
 * [SimulaVR](https://github.com/SimulaVR/Simula)
 * [Skylight](https://github.com/markehammons/Skylight)
 * [Sway](http://swaywm.org)
-* [Tablecloth](https://github.com/topisani/tablecloth)
 * [Trinkster](https://github.com/Dreyri/trinkster)
 * [Way Cooler](http://way-cooler.org/)
 * [Waybox](https://github.com/wizbright/waybox)
