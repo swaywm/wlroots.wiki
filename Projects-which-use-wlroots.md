@@ -14,6 +14,7 @@ Projects known to use wlroots:
 * [Librem5](https://developer.puri.sm/)
 * [Mahogany](https://github.com/sdilts/mahogany)
 * [Marina](https://github.com/bobcao3/Marina)
+* [Nucleus](https://gitlab.com/quantumos/nucleus/nucleus)
 * [pywm](https://github.com/jbuchermn/pywm)
 * [reminiscentia](https://github.com/Zepsylonum/reminiscentia)
 * [river](https://github.com/ifreund/river)
