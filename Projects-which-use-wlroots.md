@@ -5,6 +5,7 @@ Projects known to use wlroots:
 * [Cagebreak](https://github.com/project-repo/cagebreak)
 * [ChameleonWM](https://github.com/NickSica/ChameleonWM)
 * [comfc](https://github.com/kragniz/comfc)
+* [dwl](https://github.com/djpohly/dwl)
 * [feathers](https://github.com/raven-os/feathers)
 * [fenestra](https://github.com/telent/fenestra)
 * [Glass](https://github.com/Spindlyskit/glass)
