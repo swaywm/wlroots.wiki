@@ -2,8 +2,6 @@
 
 wlroots ships with a pkg-config entry named wlroots, which should be compatible with most build systems. Compile and install wlroots normally, then link to `pkg-config --libs wlroots` and add `pkg-config --cflags wlroots` to your compiler flags (or whatever pretty way of doing this your particular build system encourages).
 
-**Tip**: if you're using meson, you may find it useful to do `mkdir subprojects && ln -s ../../wlroots subprojects/` to add wlroots as a subproject. Then you link to it with `wlroots = dependency('wlroots', fallback: ['wlroots', 'wlroots'])` and it'll link to your checked-out clone of wlroots rather than your system-wide installation. This makes it easier to work on both wlroots and your project at the same time.
-
 You also need to link to libwayland and wire up `wayland-scanner` to scan any protocols you want to use. wlroots provides, for example, and xdg-shell implementation, but it expects you to call `wayland-scanner` to generate the header before you include `wlr/types/wlr_xdg_shell.h`. Our naming convention for Wayland protocol headers is to replace any dashes `-` with underscores `_` in the protocol name, then replace `.xml` with `_server.h`. You can get these XML files from `wayland-protocols` (usually you want to reference the path specified by `pkg-config --variable=pkgdatadir wayland-protocols` rather than copying these into your source tree), and for other protocols from [`wlr-protocols`](https://github.com/swaywm/wlr-protocols).
 
 ## Unstable features
