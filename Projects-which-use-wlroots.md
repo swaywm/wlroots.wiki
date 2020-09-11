@@ -12,6 +12,7 @@ Projects known to use wlroots:
 * [halfway](https://github.com/kqo/halfway)
 * [hikari](https://hikari.acmelabs.space/)
 * [kiwmi](https://github.com/buffet/kiwmi)
+* [labwc](https://github.com/johanmalm/labwc)
 * [Librem5](https://developer.puri.sm/)
 * [Mahogany](https://github.com/sdilts/mahogany)
 * [Marina](https://github.com/bobcao3/Marina)
