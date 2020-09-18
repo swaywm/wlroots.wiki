@@ -8,6 +8,7 @@ Projects known to use wlroots:
 * [dwl](https://github.com/djpohly/dwl)
 * [feathers](https://github.com/raven-os/feathers)
 * [fenestra](https://github.com/telent/fenestra)
+* [gamescope](https://github.com/plagman/gamescope)
 * [Glass](https://github.com/Spindlyskit/glass)
 * [halfway](https://github.com/kqo/halfway)
 * [hikari](https://hikari.acmelabs.space/)
