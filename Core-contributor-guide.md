@@ -29,7 +29,7 @@ Wait for the continuous integration build to complete before merging.
 
 - If it's small-to-medium and in your domain, merge it whenever you feel comfortable with it
 - If it's medium-to-large, merge it when it has 2 approving reviews
-- If it's large-to-huge, Drew will merge it
+- If it's large-to-huge, Simon will merge it
 
 Generally just use your common sense here.
 
