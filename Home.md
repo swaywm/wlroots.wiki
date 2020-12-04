@@ -1,2 +1,3 @@
 - [Getting started](https://github.com/swaywm/wlroots/wiki/Getting-started)
 - [Projects using wlroots](https://github.com/swaywm/wlroots/wiki/Projects-which-use-wlroots)
+- [Environment variables used by wlroots](https://github.com/swaywm/wlroots/blob/master/docs/env_vars.md)
