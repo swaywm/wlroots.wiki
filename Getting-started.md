@@ -20,13 +20,13 @@ We hang out in [#sway-devel](https://webchat.freenode.net/?channels=sway-devel),
 
 [The Wayland Protocol (book)](https://wayland-book.com)
 
+[tinywl: a small Wayland compositor written with wlroots (annotated)](https://github.com/swaywm/wlroots/tree/master/tinywl)
+
 [Writing a Wayland Compositor, Part 1: Hello wlroots](https://drewdevault.com/2018/02/17/Writing-a-Wayland-compositor-1.html)
 
 [Writing a Wayland Compositor, Part 2: Rigging up the server](https://drewdevault.com/2018/02/22/Writing-a-wayland-compositor-part-2.html)
 
 [Writing a Wayland Compositor, Part 3: Rendering a window](https://drewdevault.com/2018/02/28/Writing-a-wayland-compositor-part-3.html)
-
-[tinywl: a small Wayland compositor written with wlroots (annotated)](https://gist.github.com/ddevault/ae4d1cdcca97ffeb2c35f0878d75dc17)
 
 [Input handling in wlroots](https://drewdevault.com/2018/07/17/Input-handling-in-wlroots.html)
 
