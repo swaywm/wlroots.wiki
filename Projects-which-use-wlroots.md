@@ -36,6 +36,7 @@ Projects known to use wlroots:
 * [wio+](https://notabug.org/Leon_Plickat/wio-plus)
 * [wxrc](https://git.sr.ht/~sircmpwn/wxrc)
 * [vimway](https://github.com/joalon/vimway)
+* [vivarium](https://github.com/inclement/vivarium)
 * [xuake](https://github.com/Sasquatch-Labs/xuake)
 
 Known bindings to other programming languages:
