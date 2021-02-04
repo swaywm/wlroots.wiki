@@ -13,3 +13,12 @@ Wayland's "data device" manages selections used for clipboard, drag-and-drop, an
 * CLI tools: useful to inspect/debug the selection contents
   * wl-clipboard: Wayland-native, `wl-paste -l` to list MIME types, `wl-paste -t <type>` to paste
   * xclip: X11 (must be run from an X11 terminal emulator like xterm), `xclip -selection clipboard -o -t TARGETS` ti list MIME types, `xclip -selection clipboard -o [-t <type>]` to paste
+
+## References
+
+* Wayland
+  * https://emersion.fr/blog/2020/wayland-clipboard-drag-and-drop/
+* X11
+  * https://tronche.com/gui/x/icccm/sec-2.html
+  * https://www.freedesktop.org/wiki/Specifications/XDND/
+  * https://johnlindal.wixsite.com/xdnd
