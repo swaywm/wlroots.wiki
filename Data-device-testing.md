@@ -22,3 +22,4 @@ Wayland's "data device" manages selections used for clipboard, drag-and-drop, an
   * https://tronche.com/gui/x/icccm/sec-2.html
   * https://www.freedesktop.org/wiki/Specifications/XDND/
   * https://johnlindal.wixsite.com/xdnd
+  * http://www.call-with-current-continuation.org/rants/icccm.txt
