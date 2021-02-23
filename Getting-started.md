@@ -25,5 +25,6 @@ We hang out in [#sway-devel](https://webchat.freenode.net/?channels=sway-devel),
 * [Writing a Wayland Compositor, Part 3: Rendering a window](https://drewdevault.com/2018/02/28/Writing-a-wayland-compositor-part-3.html)
 * [Input handling in wlroots](https://drewdevault.com/2018/07/17/Input-handling-in-wlroots.html)
 * [Writing a Wayland compositor with wlroots: shells](https://drewdevault.com/2018/07/29/Wayland-shells.html)
+* [Introduction to damage tracking](https://emersion.fr/blog/2019/intro-to-damage-tracking/)
 
 You are also encouraged to read the code of [other projects using wlroots](https://github.com/swaywm/wlroots/wiki/Projects-which-use-wlroots).
