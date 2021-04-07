@@ -38,5 +38,9 @@ Don't forget to thank the contributor.
 ## Releasing a new version
 
 1. Bump the project version in `meson.build`
-2. Bump the SONAME in `meson.build`, if there are some ABI changes
-3. Create an annotated tag and push it
+2. Bump the SONAME in `meson.build`, if necessary
+3. Commit the changes
+4. Create an annotated tag and push it: `git tag $version -ase` and then `git push --follow-tags`
+5. Create an archive: `git archive --prefix="wlroots-$version/" -o wlroots-$version.tar.gz $version`
+6. Sign the archive: `gpg --detach-sign wlroots-$version.tar.gz`
+7. Create the release on GitHub
