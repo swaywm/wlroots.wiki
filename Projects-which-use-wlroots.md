@@ -12,6 +12,7 @@ Projects known to use wlroots:
 * [Glass](https://github.com/Spindlyskit/glass)
 * [halfway](https://github.com/kqo/halfway)
 * [hikari](https://hikari.acmelabs.space/)
+* [hopalong](https://github.com/iridescent-desktop/hopalong)
 * [inaban](https://hacktivis.me/git/inaban/)
 * [juliawm](https://github.com/werererer/juliawm)
 * [kiwmi](https://github.com/buffet/kiwmi)
