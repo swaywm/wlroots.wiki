@@ -14,6 +14,7 @@ Projects known to use wlroots:
 * [hikari](https://hikari.acmelabs.space/)
 * [hopalong](https://github.com/iridescent-desktop/hopalong)
 * [inaban](https://hacktivis.me/git/inaban/)
+* [japokwm](https://github.com/werererer/japokwm)
 * [juliawm](https://github.com/werererer/juliawm)
 * [kiwmi](https://github.com/buffet/kiwmi)
 * [labwc](https://github.com/johanmalm/labwc)
