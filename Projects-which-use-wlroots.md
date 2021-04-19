@@ -1,5 +1,6 @@
 Projects known to use wlroots:
 
+* [awc](https://github.com/Trundle/awc)
 * [bspwc](https://github.com/Bl4ckb0ne/bspwc)
 * [Cage](https://github.com/Hjdskes/cage)
 * [Cagebreak](https://github.com/project-repo/cagebreak)
@@ -17,6 +18,7 @@ Projects known to use wlroots:
 * [japokwm](https://github.com/werererer/japokwm)
 * [juliawm](https://github.com/werererer/juliawm)
 * [kiwmi](https://github.com/buffet/kiwmi)
+* [KWinFT](https://gitlab.com/kwinft/kwinft/-/issues/137)
 * [labwc](https://github.com/johanmalm/labwc)
 * [Librem5](https://developer.puri.sm/)
 * [Mahogany](https://github.com/sdilts/mahogany)
