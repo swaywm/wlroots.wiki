@@ -27,6 +27,7 @@ Projects known to use wlroots:
 * [pywm](https://github.com/jbuchermn/pywm)
 * [reminiscentia](https://github.com/Zepsylonum/reminiscentia)
 * [river](https://github.com/ifreund/river)
+* [RoseQuartz](https://github.com/branwright1/RoseQuartz)
 * [SimulaVR](https://github.com/SimulaVR/Simula)
 * [Skylight](https://github.com/markehammons/Skylight)
 * [Sway](http://swaywm.org)
@@ -54,6 +55,7 @@ Known bindings to other programming languages:
 * [Python](https://github.com/flacjacket/pywlroots)
 * [Rust](https://github.com/swaywm/wlroots-rs)
 * [Swift](https://github.com/swiftwayland/swift-wlroots)
+* [Zig](https://github.com/swaywm/zig-wlroots)
 
 Interesting related projects:
 
