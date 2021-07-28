@@ -12,7 +12,7 @@ echo 0x00 | sudo tee /sys/module/drm/parameters/debug # Disable DRM logging
 
 Replace sway with whatever program/compositor you're testing. Please note that the DRM debugging log is **EXTREMELY** verbose. Reproduce your issue as quickly as you can, so we don't have to sift through potentially hundreds of thousands of log messages.
 
-Please attach the whole log file to your bug reports. The interesting part of the log will often be right before a line which looks like:
+Please attach the whole log file to your bug reports. The interesting part of the log will _often_ be right before a line which looks like:
 
 ```
 [ 2079.295837] [drm:drm_atomic_check_only [drm]] atomic driver check for 000000001dac41bb failed: -28
