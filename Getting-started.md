@@ -14,7 +14,7 @@ wlroots is largely documented through comments in the headers. Read 'em. Also ch
 
 ## Support
 
-We hang out in [#sway-devel](https://web.libera.chat/?channels=#sway-devel), an IRC channel on [Libera Chat](https://libera.chat). Come in and ask questions.
+We hang out in [#sway-devel](https://web.libera.chat/gamja/?channels=#sway-devel), an IRC channel on [Libera Chat](https://libera.chat). Come in and ask questions.
 
 ## Additional resources
 
