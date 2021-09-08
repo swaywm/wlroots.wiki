@@ -20,7 +20,7 @@ Projects known to use wlroots:
 * [Mahogany](https://github.com/sdilts/mahogany)
 * [Marina](https://github.com/bobcao3/Marina)
 * [Nucleus](https://gitlab.com/quantumos/nucleus/nucleus)
-* [phoc[(https://gitlab.gnome.org/World/Phosh/phoc)
+* [phoc](https://gitlab.gnome.org/World/Phosh/phoc)
 * [pywm](https://github.com/jbuchermn/pywm)
 * [river](https://github.com/ifreund/river)
 * [SimulaVR](https://github.com/SimulaVR/Simula)
