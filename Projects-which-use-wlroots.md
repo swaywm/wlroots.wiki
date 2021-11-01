@@ -22,7 +22,7 @@ Projects known to use wlroots:
 * [Nucleus](https://gitlab.com/quantumos/nucleus/nucleus)
 * [phoc](https://gitlab.gnome.org/World/Phosh/phoc)
 * [pywm](https://github.com/jbuchermn/pywm)
-* [river](https://github.com/ifreund/river)
+* [river](https://github.com/riverwm/river)
 * [SimulaVR](https://github.com/SimulaVR/Simula)
 * [Skylight](https://github.com/markehammons/Skylight)
 * [Sway](http://swaywm.org)
